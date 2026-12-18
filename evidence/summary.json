@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "currency": "USD",
+  "monetary_unit": "integer cents (100 cents = 1 USD)",
+  "counts": {
+    "source_pdfs": 7,
+    "source_pages": 10,
+    "extracted_lines_including_copies": 11,
+    "ready_documents": 3,
+    "held_documents": 4,
+    "duplicate_copies": 1,
+    "conflicting_identity_documents": 0,
+    "documents_without_known_declared_amount": 0,
+    "canonical_documents": 6,
+    "review_findings": 5
+  },
+  "amounts_cents": {
+    "ready": 101800,
+    "intake_known_declared_including_copies": 205375,
+    "canonical_known_declared_excluding_copies_and_conflicts": 178575,
+    "canonical_held_known_declared": 76775,
+    "held_known_declared_including_copies": 103575
+  },
+  "invoices": [
+    {
+      "source_pdf": "01-clean.pdf",
+      "sha256": "382e442f0d19bd62b82caba4277361be517463a96960df3760518ead22df6532",
+      "page_count": 2,
+      "layout": "A",
+      "supplier": "North Quay Components",
+      "invoice_id": "INV-004201",
+      "po_id": "000172",
+      "issued_on": "2026-10-03",
+      "declared_cents": 26800,
+      "status": "READY",
+      "duplicate_of": null,
+      "conflicting_id": false,
+      "findings": [],
+      "lines": [
+        {
+          "page": 1,
+          "po_line": "001",
+          "sku": "000041",
+          "quantity": 8,
+          "unit_price_cents": 1950,
+          "amount_cents": 15600,
+          "ordered_quantity": 8,
+          "receipt_quantity_as_of_invoice": 8,
+          "previously_ready_quantity": 0,
+          "po_unit_price_cents": 1950,
+          "po_expected_amount_cents": 15600
+        },
+        {
+          "page": 2,
+          "po_line": "002",
+          "sku": "000057",
+          "quantity": 4,
+          "unit_price_cents": 2800,
+          "amount_cents": 11200,
+          "ordered_quantity": 4,
+          "receipt_quantity_as_of_invoice": 4,
+          "previously_ready_quantity": 0,
+          "po_unit_price_cents": 2800,
+          "po_expected_amount_cents": 11200
+        }
+      ],
+      "invoice_line_sum_cents": 26800,
+      "po_expected_total_cents": 26800
+    },
+    {
+      "source_pdf": "02-partial.pdf",
+      "sha256": "77a852df5797af2948521e443aa882f33f651dadf05a9de336972b29f4d1202f",
+      "page_count": 1,
+      "layout": "B",
+      "supplier": "North Quay Components",
+      "invoice_id": "INV-004202",
+      "po_id": "000188",
+      "issued_on": "2026-10-05",
+      "declared_cents": 50000,
+      "status": "READY",
+      "duplicate_of": null,
+      "conflicting_id": false,
+      "findings": [],
+      "lines": [
+        {
+          "page": 1,
+          "po_line": "001",
+          "sku": "000603",
+          "quantity": 4,
+          "unit_price_cents": 12500,
+          "amount_cents": 50000,
+          "ordered_quantity": 10,
+          "receipt_quantity_as_of_invoice": 4,
+          "previously_ready_quantity": 0,
+          "po_unit_price_cents": 12500,
+          "po_expected_amount_cents": 50000
+        }
+      ],
+      "invoice_line_sum_cents": 50000,
+      "po_expected_total_cents": 50000
+    },
+    {
+      "source_pdf": "03-overbilling.pdf",
+      "sha256": "612716c432d2afc7a4a5fae433ccb2bbc351e1ac891f349bb54bff86543ae0ce",
+      "page_count": 1,
+      "layout": "B",
+      "supplier": "North Quay Components",
+      "invoice_id": "INV-004203",
+      "po_id": "000188",
+      "issued_on": "2026-10-09",
+      "declared_cents": 37500,
+      "status": "HELD",
+      "duplicate_of": null,
+      "conflicting_id": false,
+      "findings": [
+        {
+          "code": "CUMULATIVE_QUANTITY_EXCEEDS_AVAILABLE",
+          "page": 1,
+          "po_line": "001",
+          "detail": "Previously ready 4 + current 3 = 7; 6 received by 2026-10-09 and 10 ordered."
+        }
+      ],
+      "lines": [
+        {
+          "page": 1,
+          "po_line": "001",
+          "sku": "000603",
+          "quantity": 3,
+          "unit_price_cents": 12500,
+          "amount_cents": 37500,
+          "ordered_quantity": 10,
+          "receipt_quantity_as_of_invoice": 6,
+          "previously_ready_quantity": 4,
+          "po_unit_price_cents": 12500,
+          "po_expected_amount_cents": 37500
+        }
+      ],
+      "invoice_line_sum_cents": 37500,
+      "po_expected_total_cents": 37500
+    },
+    {
+      "source_pdf": "04-swapped.pdf",
+      "sha256": "085e42f3ad5532117f1b1b3c3f81036b6ac2e30040390f0b2f84f11e28fc1c4a",
+      "page_count": 1,
+      "layout": "A",
+      "supplier": "North Quay Components",
+      "invoice_id": "INV-004204",
+      "po_id": "000195",
+      "issued_on": "2026-10-10",
+      "declared_cents": 30000,
+      "status": "HELD",
+      "duplicate_of": null,
+      "conflicting_id": false,
+      "findings": [
+        {
+          "code": "LINE_PRICE_MISMATCH",
+          "page": 1,
+          "po_line": "001",
+          "detail": "Invoice line 18000 cents vs PO expectation 12000 cents; invoice unit 9000 cents vs PO unit 6000 cents."
+        },
+        {
+          "code": "LINE_PRICE_MISMATCH",
+          "page": 1,
+          "po_line": "002",
+          "detail": "Invoice line 12000 cents vs PO expectation 18000 cents; invoice unit 6000 cents vs PO unit 9000 cents."
+        }
+      ],
+      "lines": [
+        {
+          "page": 1,
+          "po_line": "001",
+          "sku": "000013",
+          "quantity": 2,
+          "unit_price_cents": 9000,
+          "amount_cents": 18000,
+          "ordered_quantity": 2,
+          "receipt_quantity_as_of_invoice": 2,
+          "previously_ready_quantity": 0,
+          "po_unit_price_cents": 6000,
+          "po_expected_amount_cents": 12000
+        },
+        {
+          "page": 1,
+          "po_line": "002",
+          "sku": "000017",
+          "quantity": 2,
+          "unit_price_cents": 6000,
+          "amount_cents": 12000,
+          "ordered_quantity": 2,
+          "receipt_quantity_as_of_invoice": 2,
+          "previously_ready_quantity": 0,
+          "po_unit_price_cents": 9000,
+          "po_expected_amount_cents": 18000
+        }
+      ],
+      "invoice_line_sum_cents": 30000,
+      "po_expected_total_cents": 30000
+    },
+    {
+      "source_pdf": "05-missing.pdf",
+      "sha256": "72268d7e1f168fcb7b03039089c26b24b991feb7b803ec6c6aadbe5fc440732a",
+      "page_count": 2,
+      "layout": "B",
+      "supplier": "North Quay Components",
+      "invoice_id": "INV-004205",
+      "po_id": "000207",
+      "issued_on": "2026-10-11",
+      "declared_cents": 9275,
+      "status": "HELD",
+      "duplicate_of": null,
+      "conflicting_id": false,
+      "findings": [
+        {
+          "code": "LINE_AMOUNT_UNREADABLE",
+          "page": 2,
+          "po_line": "002",
+          "detail": "Extended amount is missing or unreadable. Obtain a readable source amount."
+        }
+      ],
+      "lines": [
+        {
+          "page": 1,
+          "po_line": "001",
+          "sku": "000201",
+          "quantity": 1,
+          "unit_price_cents": 4725,
+          "amount_cents": 4725,
+          "ordered_quantity": 2,
+          "receipt_quantity_as_of_invoice": 2,
+          "previously_ready_quantity": 0,
+          "po_unit_price_cents": 4725,
+          "po_expected_amount_cents": 4725
+        },
+        {
+          "page": 2,
+          "po_line": "002",
+          "sku": "000202",
+          "quantity": 2,
+          "unit_price_cents": 2275,
+          "amount_cents": null,
+          "ordered_quantity": 2,
+          "receipt_quantity_as_of_invoice": 2,
+          "previously_ready_quantity": 0,
+          "po_unit_price_cents": 2275,
+          "po_expected_amount_cents": 4550
+        }
+      ],
+      "invoice_line_sum_cents": null,
+      "po_expected_total_cents": 9275
+    },
+    {
+      "source_pdf": "06-remaining.pdf",
+      "sha256": "a08a37cf7572561fd4fbebb7da3adfc0976f9f99dd5500081194f7a59d0e91bb",
+      "page_count": 1,
+      "layout": "A",
+      "supplier": "North Quay Components",
+      "invoice_id": "INV-004206",
+      "po_id": "000188",
+      "issued_on": "2026-10-12",
+      "declared_cents": 25000,
+      "status": "READY",
+      "duplicate_of": null,
+      "conflicting_id": false,
+      "findings": [],
+      "lines": [
+        {
+          "page": 1,
+          "po_line": "001",
+          "sku": "000603",
+          "quantity": 2,
+          "unit_price_cents": 12500,
+          "amount_cents": 25000,
+          "ordered_quantity": 10,
+          "receipt_quantity_as_of_invoice": 6,
+          "previously_ready_quantity": 4,
+          "po_unit_price_cents": 12500,
+          "po_expected_amount_cents": 25000
+        }
+      ],
+      "invoice_line_sum_cents": 25000,
+      "po_expected_total_cents": 25000
+    },
+    {
+      "source_pdf": "07-duplicate-copy.pdf",
+      "sha256": "382e442f0d19bd62b82caba4277361be517463a96960df3760518ead22df6532",
+      "page_count": 2,
+      "layout": "A",
+      "supplier": "North Quay Components",
+      "invoice_id": "INV-004201",
+      "po_id": "000172",
+      "issued_on": "2026-10-03",
+      "declared_cents": 26800,
+      "status": "HELD",
+      "duplicate_of": "01-clean.pdf",
+      "conflicting_id": false,
+      "findings": [
+        {
+          "code": "DUPLICATE_COPY",
+          "page": 1,
+          "po_line": null,
+          "detail": "Byte-identical copy of 01-clean.pdf; exclude from payable controls."
+        }
+      ],
+      "lines": [
+        {
+          "page": 1,
+          "po_line": "001",
+          "sku": "000041",
+          "quantity": 8,
+          "unit_price_cents": 1950,
+          "amount_cents": 15600,
+          "ordered_quantity": null,
+          "receipt_quantity_as_of_invoice": null,
+          "previously_ready_quantity": null,
+          "po_unit_price_cents": null,
+          "po_expected_amount_cents": null
+        },
+        {
+          "page": 2,
+          "po_line": "002",
+          "sku": "000057",
+          "quantity": 4,
+          "unit_price_cents": 2800,
+          "amount_cents": 11200,
+          "ordered_quantity": null,
+          "receipt_quantity_as_of_invoice": null,
+          "previously_ready_quantity": null,
+          "po_unit_price_cents": null,
+          "po_expected_amount_cents": null
+        }
+      ],
+      "invoice_line_sum_cents": 26800,
+      "po_expected_total_cents": null
+    }
+  ]
+}

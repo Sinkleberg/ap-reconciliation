@@ -1,0 +1,10 @@
+receipt_id,received_on,supplier,po_id,po_line,sku,received_qty
+GR-0072,2026-10-02,North Quay Components,000172,001,000041,8
+GR-0072,2026-10-02,North Quay Components,000172,002,000057,4
+GR-0073,2026-10-03,North Quay Components,000188,001,000603,4
+GR-0079,2026-10-07,North Quay Components,000188,001,000603,2
+GR-0080,2026-10-08,North Quay Components,000195,001,000013,2
+GR-0080,2026-10-08,North Quay Components,000195,002,000017,2
+GR-0081,2026-10-09,North Quay Components,000207,001,000201,2
+GR-0081,2026-10-09,North Quay Components,000207,002,000202,2
+GR-0086,2026-10-20,North Quay Components,000188,001,000603,4

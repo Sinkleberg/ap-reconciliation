@@ -1,0 +1,8 @@
+supplier,po_id,po_line,sku,ordered_qty,unit_price_usd,currency
+North Quay Components,000172,001,000041,8,19.50,USD
+North Quay Components,000172,002,000057,4,28.00,USD
+North Quay Components,000188,001,000603,10,125.00,USD
+North Quay Components,000195,001,000013,2,60.00,USD
+North Quay Components,000195,002,000017,2,90.00,USD
+North Quay Components,000207,001,000201,2,47.25,USD
+North Quay Components,000207,002,000202,2,22.75,USD
