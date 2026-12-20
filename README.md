@@ -1,5 +1,7 @@
 # Invoice, purchase order and receipt reconciliation
 
+![An invoice, purchase order and receipt illustrate a three-way match with $1,018 across three fictional invoices ready for review.](evidence/cover.png)
+
 This fictional accounts payable batch matches supplier invoice lines to purchase orders and goods receipts. The seven input PDFs have two text layouts and ten pages. The demo marks three invoices ready for review handoff, totaling **$1,018.00**, and holds four files. Ready is an internal match result. The workflow reads local files and writes reports.
 
 ![Three-way match with two offsetting price errors](review.png)
